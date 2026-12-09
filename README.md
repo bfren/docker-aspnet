@@ -72,8 +72,8 @@ Images are published to Docker Hub (`bfren/aspnet`) and Quay.io (`quay.io/bfren/
 | `netX`         | `net10`       | You want the latest image for a .NET version          |
 | `netX-MAJOR`   | `net10-8`     | You want updates, but not breaking changes            |
 | `netX-MINOR`   | `net10-8.0`   | You want fixes only - **recommended for building on** |
-| `netX-VERSION` | `net10-8.0.3` | You want to pin this image exactly                    |
-| `netX.Y.Z`     | `net10.0.15`  | You want an exact .NET runtime release                |
+| `netX-VERSION` | `net10-8.0.4` | You want to pin this image exactly                    |
+| `netX.Y.Z`     | `net10.0.16`  | You want an exact .NET runtime release                |
 
 A new `MAJOR` version means a breaking change. Before moving to one, read the [changelog](CHANGELOG.md), where each breaking change is marked **Breaking**.
 
@@ -81,8 +81,8 @@ There is no `latest` tag - always choose a .NET version.
 
 | .NET | Runtime | Type              | Alpine | Microsoft support ends |
 | ---- | ------- | ----------------- | ------ | ---------------------- |
-| 11   | 11.0.0  | Standard support  | 3.24   | 2028-11-14             |
-| 10   | 10.0.15 | Long-term support | 3.24   | 2028-11-14             |
+| 11   | 11.0.1  | Standard support  | 3.25   | 2028-11-14             |
+| 10   | 10.0.16 | Long-term support | 3.25   | 2028-11-14             |
 
 .NET 8 and 9 reached the end of support on 2026-11-10 - version 7.0.2 was the last release with .NET 8 and 9 images. .NET 10 has long-term support; .NET 11 has standard support, which ends on the same date. [Source: .NET Support Policy](https://dotnet.microsoft.com/platform/support/policy)
 
