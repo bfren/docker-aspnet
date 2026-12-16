@@ -4,7 +4,7 @@ set -euo pipefail
 
 docker pull bfren/alpine
 
-BASE_VERSION="7.1.0"
+BASE_VERSION="7.1.1"
 echo "Base: ${BASE_VERSION}"
 
 ASPNET_VERSIONS="10 11"
