@@ -24,7 +24,7 @@ def main [] {
     }
     bf write $"Installing .NET v($revision)."
 
-    # install dotnet dependencies
+    # install dotnet dependencies - .NET also needs tzdata to convert between time zones, but the base image includes it
     let deps = [
         icu-libs
         libgcc
