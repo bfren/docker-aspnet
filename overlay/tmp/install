@@ -30,7 +30,6 @@ def main [] {
         libgcc
         libssl3
         libstdc++
-        tzdata
     ]
     bf write "Installing .NET dependencies."
     bf pkg install $deps
