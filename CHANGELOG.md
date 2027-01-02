@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [8.0.8] - 2027-01-02
+
+### Security
+
+- Base image updated to `bfren/alpine-s6` [7.1.4](https://github.com/bfren/docker-alpine-s6/blob/v7.1.4/CHANGELOG.md),
+  which fixes three vulnerabilities in BusyBox: CVE-2025-60876 and CVE-2026-124747 in `wget`, and CVE-2026-38755 in
+  `ash`. `wget` now refuses URLs containing unencoded spaces or control characters, and `ash` stops with an error when
+  function calls are nested 1,000 deep.
+
 ## [8.0.7] - 2026-12-23
 
 ### Changed
@@ -118,6 +127,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Images are built and published by the shared `bfren/docker` build workflow (`build.yml`), replacing the separate
   `dev.yml` and `publish.yml` workflows.
 
+[8.0.8]: https://github.com/bfren/docker-aspnet/compare/v8.0.7...v8.0.8
 [8.0.7]: https://github.com/bfren/docker-aspnet/compare/v8.0.6...v8.0.7
 [8.0.6]: https://github.com/bfren/docker-aspnet/compare/v8.0.5...v8.0.6
 [8.0.5]: https://github.com/bfren/docker-aspnet/compare/v8.0.4...v8.0.5
