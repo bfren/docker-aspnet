@@ -72,7 +72,7 @@ Images are published to Docker Hub (`bfren/aspnet`) and Quay.io (`quay.io/bfren/
 | `netX`         | `net10`       | You want the latest image for a .NET version          |
 | `netX-MAJOR`   | `net10-8`     | You want updates, but not breaking changes            |
 | `netX-MINOR`   | `net10-8.0`   | You want fixes only - **recommended for building on** |
-| `netX-VERSION` | `net10-8.0.7` | You want to pin this image exactly                    |
+| `netX-VERSION` | `net10-8.0.8` | You want to pin this image exactly                    |
 | `netX.Y.Z`     | `net10.0.16`  | You want an exact .NET runtime release                |
 
 A new `MAJOR` version means a breaking change. Before moving to one, read the [changelog](CHANGELOG.md), where each breaking change is marked **Breaking**.
@@ -245,4 +245,4 @@ So that you can start it before the application is published, and so a crash onl
 
 ## Copyright
 
-> Copyright (c) 2021-2026 [bfren](https://bfren.dev) (unless otherwise stated)
+> Copyright (c) 2021-2027 [bfren](https://bfren.dev) (unless otherwise stated)
